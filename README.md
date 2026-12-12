@@ -26,17 +26,16 @@ This repository holds the core business-rule controllers and Gate review documen
 Mini_project_skill_swap/
 ├── README.md
 ├── README.txt
-├── backend/
-│   └── controllers/
-│       ├── assessmentController.js
-│       ├── connectController.js
-│       ├── dashboardController.js
-│       ├── requestController.js
-│       ├── sessionController.js
-│       ├── skillController.js
-│       ├── videoRoomController.js
-│       └── walletController.js
-└── docs/
+├── logic and rule zip/
+│   ├── assessmentController.js
+│   ├── connectController.js
+│   ├── dashboardController.js
+│   ├── requestController.js
+│   ├── sessionController.js
+│   ├── skillController.js
+│   ├── videoRoomController.js
+│   └── walletController.js
+└── logic and rule content/
     ├── 02_Engine2_Logic_and_Rule_finalReport.docx
     ├── Logic_Rule_Gate_0_Updated.docx
     ├── Logic_Rule_Gate_1_Updated.docx
@@ -48,7 +47,7 @@ Mini_project_skill_swap/
 
 ---
 
-## Backend Controllers (`backend/controllers/`)
+## Backend Controllers (`logic and rule zip/`)
 
 | File | Responsibility |
 | --- | --- |
@@ -63,7 +62,7 @@ Mini_project_skill_swap/
 
 ---
 
-## Documentation (`docs/`)
+## Documentation (`logic and rule content/`)
 
 | Document | Description |
 | --- | --- |
